@@ -1,1 +1,1 @@
-Welcome to the nif wiki!
+![image](https://github.com/user-attachments/assets/e630d320-4f92-4af7-9b92-ca4ddc1cb211)
